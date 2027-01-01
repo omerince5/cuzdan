@@ -1,0 +1,16 @@
+{
+  "name": "Gelir - Gider Yatırım Takip",
+  "short_name": "Cüzdan",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#eef2f6",
+  "theme_color": "#14213d",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
